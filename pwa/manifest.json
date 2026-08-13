@@ -1,0 +1,19 @@
+{
+  "name": "CHEP Patient App",
+  "short_name": "CHEP App",
+  "description": "Patient mobile app for appointments, bills, reports and reminders.",
+  "start_url": "/mediconnect360/pwa/index.php",
+  "scope": "/mediconnect360/pwa/",
+  "display": "standalone",
+  "background_color": "#fff9ec",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "img/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
